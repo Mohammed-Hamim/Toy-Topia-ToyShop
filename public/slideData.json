@@ -1,0 +1,37 @@
+[
+    {
+        "toyName": "Rainbow Unicorn Plushie",
+        "title": "Soft, Magical & Huggable!",
+        "description": "Bring home the magic with our Rainbow Unicorn Plushie — your child’s cuddly dream come true!",
+        "image": "https://i.ibb.co.com/5hrCRZJ1/images-q-tbn-ANd9-Gc-Qshge6-SGNh-YXifnz2-Usn-Run-Fu252-Lzm34w-TA-s.jpg",
+        "btnText": "Shop Now"
+    },
+    {
+        "toyName": "Speed Racer Car",
+        "title": "Zoom into Fun Adventures!",
+        "description": "Experience speed and excitement with our sleek, durable race cars — built for little champions!",
+        "image": "https://i.ibb.co.com/5W8BHgrs/images-q-tbn-ANd9-Gc-Tc2ha8n-Cxs-Sy-Vl-j-Wp-QM6lg-J8-HUv-G5m-B-jnw-s.jpg",
+        "btnText": "Buy Now"
+    },
+    {
+        "toyName": "Building Blocks Set",
+        "title": "Build, Learn & Imagine!",
+        "description": "Unleash creativity with our colorful block sets — perfect for curious little builders!",
+        "image": "https://i.ibb.co.com/qMYFBThp/images-q-tbn-ANd9-Gc-S757r-Vrr-OYD5x-YI4-Gd-QIx1-HEu-Mz0-VPBh6-Zsg-s.jpg",
+        "btnText": "Explore Now"
+    },
+    {
+        "toyName": "Talking Teddy Bear",
+        "title": "Your New Best Friend!",
+        "description": "This adorable bear talks, sings, and brings joy — a must-have cuddle buddy for every child!",
+        "image": "https://i.ibb.co.com/8DVMPVbJ/images-q-tbn-ANd9-Gc-Rh-Mc-16df-Vivif-H1mis-Qq-IAVW8-Z5k2gr98w-s.jpg",
+        "btnText": "Try Now"
+    },
+    {
+        "toyName": "Mini Drone Explorer",
+        "title": "Fly High, Play Smart!",
+        "description": "Take fun to new heights with our easy-to-control mini drone — safe and exciting for kids!",
+        "image": "https://i.ibb.co.com/dJ4L7m5T/images-q-tbn-ANd9-Gc-Sq-4zys-M1f-H9d-NZZLZpiwuh-Hg-MOY0-Uf-SOCA-s.jpg",
+        "btnText": "Order Now"
+    }
+]

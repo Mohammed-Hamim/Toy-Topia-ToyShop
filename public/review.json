@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Emma Johnson",
+        "review": "Absolutely love the toys! My kids are obsessed with the Lego set.",
+        "imageURL": "https://randomuser.me/api/portraits/women/21.jpg",
+        "rating": 5
+    },
+    {
+        "name": "Liam Smith",
+        "review": "Great service and fast delivery. The plush toys are so soft!",
+        "imageURL": "https://randomuser.me/api/portraits/men/34.jpg",
+        "rating": 4.5
+    },
+    {
+        "name": "Olivia Brown",
+        "review": "The magnetic fishing game is a hit at family game night.",
+        "imageURL": "https://randomuser.me/api/portraits/women/45.jpg",
+        "rating": 4
+    },
+    {
+        "name": "Noah Davis",
+        "review": "Kids love the RC car! Very durable and fun to play with.",
+        "imageURL": "https://randomuser.me/api/portraits/men/56.jpg",
+        "rating": 4.7
+    },
+    {
+        "name": "Ava Wilson",
+        "review": "Amazing art & craft kit. Keeps my children busy and creative.",
+        "imageURL": "https://randomuser.me/api/portraits/women/67.jpg",
+        "rating": 5
+    },
+    {
+        "name": "Ethan Miller",
+        "review": "Wooden puzzle train is fantastic! Great quality and educational.",
+        "imageURL": "https://randomuser.me/api/portraits/men/78.jpg",
+        "rating": 4.8
+    },
+    {
+        "name": "Sophia Moore",
+        "review": "Plush teddy bear is so soft and cuddly. My daughter loves it.",
+        "imageURL": "https://randomuser.me/api/portraits/women/89.jpg",
+        "rating": 4.6
+    },
+    {
+        "name": "James Taylor",
+        "review": "Building blocks set is perfect for my 5-year-old. Highly recommend!",
+        "imageURL": "https://randomuser.me/api/portraits/men/90.jpg",
+        "rating": 4.9
+    },
+    {
+        "name": "Isabella Anderson",
+        "review": "Talking teddy bear is a hit! Entertaining and interactive.",
+        "imageURL": "https://randomuser.me/api/portraits/women/12.jpg",
+        "rating": 5
+    },
+    {
+        "name": "Lucas Thomas",
+        "review": "Mini drone is awesome. Easy to control and very safe for kids.",
+        "imageURL": "https://randomuser.me/api/portraits/men/23.jpg",
+        "rating": 4.7
+    }
+]
